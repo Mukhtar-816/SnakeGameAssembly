@@ -14,7 +14,7 @@ snakeY             BYTE MAX_SNAKE_LENGTH DUP(?)
 snakeLength        DWORD 3
 direction          BYTE 1          ; 0=Up, 1=Right, 2=Down, 3=Left
 
-; Snake colors (stored in memory)
+; Snake colors 
 snakeHeadColor     BYTE 0Eh        ; Yellow
 snakeBodyColor     BYTE 0Ah        ; Green
 
@@ -28,7 +28,7 @@ score              DWORD 0
 
 ; Menu messages
 msgTitle           BYTE "========================================",0
-msgGameTitle       BYTE "         SNAKE GAME - MASM",0
+msgGameTitle       BYTE "         SNAKE GAME - Assembly",0
 msgDivider         BYTE "========================================",0
 msgMenu1           BYTE "         1. Play Game",0
 msgMenu2           BYTE "         2. Select Snake Color",0
