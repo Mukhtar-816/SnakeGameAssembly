@@ -60,7 +60,7 @@ msgPlayAgain       BYTE "Play again? (Y/N): ",0
 ; Characters
 snakeHeadChar      BYTE 254,0      ; █
 snakeBodyChar      BYTE 178,0      ; ▓
-foodChar           BYTE '*',0       ; ☼
+foodChar           BYTE '*',0      ; *
 borderChar         BYTE 219,0      ; █
 emptyChar          BYTE ' ',0
 
