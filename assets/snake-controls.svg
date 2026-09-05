@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+  <title id="title">Snake game controls</title>
+  <desc id="desc">Arrow key controls, escape key, and color customization for the Assembly snake game.</desc>
+  <rect width="1000" height="190" rx="24" fill="#f4f7f8"/>
+  <g font-family="Arial, sans-serif" fill="#153746">
+    <text x="45" y="42" font-size="18" font-weight="700" letter-spacing="2">CONTROLS</text>
+    <text x="45" y="70" font-size="14" fill="#58727a">MOVE, PAUSE THE RUN, AND MAKE IT YOURS</text>
+  </g>
+  <g transform="translate(320 26)">
+    <rect x="48" y="0" width="46" height="46" rx="8" fill="#153746"/>
+    <rect x="0" y="51" width="46" height="46" rx="8" fill="#153746"/>
+    <rect x="48" y="51" width="46" height="46" rx="8" fill="#158f8b"/>
+    <rect x="96" y="51" width="46" height="46" rx="8" fill="#153746"/>
+    <path d="M71 32V14m0 0-8 9m8-9 8 9M23 74h18m0 0-9-8m9 8-9 8M71 68v18m0 0-8-9m8 9 8-9M119 74h-18m0 0 9-8m-9 8 9 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(545 36)">
+    <rect width="110" height="58" rx="10" fill="#f06f61"/>
+    <text x="55" y="37" fill="#fff" font-family="monospace" font-size="22" font-weight="700" text-anchor="middle">ESC</text>
+    <text x="130" y="25" fill="#153746" font-family="Arial, sans-serif" font-size="16" font-weight="700">Return to menu</text>
+    <text x="130" y="48" fill="#58727a" font-family="Arial, sans-serif" font-size="13">End the current run</text>
+  </g>
+  <g transform="translate(545 112)">
+    <circle cx="15" cy="15" r="10" fill="#f4b942"/>
+    <circle cx="44" cy="15" r="10" fill="#7ee787"/>
+    <circle cx="73" cy="15" r="10" fill="#67d5df"/>
+    <text x="105" y="21" fill="#153746" font-family="Arial, sans-serif" font-size="16" font-weight="700">7 color choices</text>
+  </g>
+</svg>
